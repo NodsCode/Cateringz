@@ -1,0 +1,158 @@
+body {
+    font-family: "Playfair Display", serif;
+    margin: 0;
+    padding: 0;
+    background-color: #5B8A72;
+}
+
+/* Navbar css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(51, 51, 51, 0.8);
+    padding: 10px 20px;
+    backdrop-filter: blur(10px);
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    border: 2px solid transparent;
+    padding: 5px;
+    transition: border 0.3s ease;
+    border-radius: 4px;
+}
+
+.navbar ul li a:hover {
+    border: 2px solid #000;
+    border-radius: 4px;
+}
+
+/* Navbar css */
+/* Top-line css */
+.top-line {
+    text-align: center;
+    margin-top: 100px;
+    font-size: 60px;
+    text-decoration: underline #367B58;
+    color: antiquewhite;
+}
+
+/* Testimonial container css */
+.testimonial-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.testimonial {
+    background-color: #FFF;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+    padding: 20px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.testimonial-img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+}
+
+.testimonial-content { /*Adjust the position of the content of each box to the middle */
+    text-align: center;
+    margin-top: 10px;
+}
+
+.testimonial-content h3 { /*Adjust the color and margin for the text inside the review (name and jobs)*/
+    margin-bottom: 10px;
+    color: #367B58;
+}
+
+.testimonial-content p { /*Adjust the testimonial text*/
+    color: #333;
+}
+
+/* responsive start at 768px for tablet*/
+
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .top-line {
+        font-size: 40px;
+        margin-top: 50px;
+    }
+
+    .testimonial {
+        width: 80%;
+    }
+}
+
+/*Responsive start at 480 for phones*/
+@media (max-width: 480px) {
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .navbar ul li a {
+        font-size: 20px;
+    }
+
+    .top-line {
+        font-size: 28px;
+        margin-top: 30px;
+    }
+
+    .testimonial {
+        width: 100%;
+        margin: 10px 0;
+        padding: 15px;
+    }
+
+    .testimonial-img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .testimonial-content h3 {
+        font-size: 18px;
+    }
+
+    .testimonial-content p {
+        font-size: 14px;
+    }
+}

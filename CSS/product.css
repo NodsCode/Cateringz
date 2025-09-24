@@ -1,0 +1,172 @@
+@font-face { /*Import My own custom Font*/
+    font-family: 'PlusJakartaSans';
+    src: url('fonts/PlusJakartaSans-VariableFont_wght.ttf') format('truetype');
+}
+
+@font-face {
+    font-family: 'Inter';
+    src: url('fonts/Inter-VariableFont_slnt,wght.ttf') format('truetype');
+}
+
+body {
+    background-color: #5B8A72;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #367B58;
+    padding: 10px 20px;
+}
+
+.navbar .logo {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: #FFF;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.menu-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+.menu-item {
+    display: flex;
+    background-color: #C3E2C2;
+    border-left: 10px solid #367B58;
+    margin: 10px 0;
+    width: 80%;
+    max-width: 800px;
+}
+
+.img-container {
+    flex: 0 0 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 10px;
+}
+
+.img-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+}
+
+.text-container {
+    flex: 1;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.text-container h2 {
+    margin: 0 0 10px 0;
+    color: #367B58;
+    font-family: 'PlusJakartaSans', sans-serif;
+}
+
+.text-container p {
+    margin: 5px 0;
+    color: #333;
+}
+
+.text-container .price {
+    font-size: 18px;
+    color: #367B58;
+    font-weight: bold;
+    align-self: flex-end;
+    font-family: 'Inter', sans-serif;
+    background: none;
+    border: 2px solid #367B58; /* Add border styling */
+    border-radius: 5px; /* Add border radius for rounded corners */
+    cursor: pointer;
+    padding: 5px 10px; /* Add padding for better appearance */
+}
+
+.text-container .price:active {
+    color: yellow;
+    background-color: #367B58; /* Change background color when clicked */
+    color: white; /* Change text color when clicked */
+}
+
+/* Responsive for tablet Start At 768px */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .menu-item {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+    }
+
+    .img-container {
+        flex: none;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .text-container {
+        padding: 10px;
+        text-align: center;
+    }
+
+    .text-container .price {
+        align-self: center;
+    }
+}
+
+/* Responsive for phones Start At 480px */
+@media (max-width: 480px) {
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .navbar ul li a {
+        font-size: 16px;
+    }
+
+    .text-container h2 {
+        font-size: 20px;
+    }
+
+    .text-container p {
+        font-size: 14px;
+    }
+
+    .text-container .price {
+        font-size: 16px;
+        padding: 5px;
+    }
+}

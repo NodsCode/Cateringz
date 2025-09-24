@@ -1,0 +1,253 @@
+body {
+    margin: 0;
+    font-family: "Playfair Display", serif;
+}
+
+/* Navbar css */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(51, 51, 51, 0.8);
+    padding: 10px 20px;
+    backdrop-filter: blur(10px);
+}
+
+.navbar .logo {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    border: 2px solid transparent;
+    padding: 5px;
+    transition: border 0.3s ease;
+    border-radius: 4px;
+}
+
+.navbar ul li a:hover {
+    border: 2px solid #000;
+    border-radius: 4px;
+}
+
+/* Opener section */
+.opener {
+    text-align: center;
+    margin-top: 100px;
+    z-index: 0;
+    position: relative;
+    color: antiquewhite;
+}
+
+.opener h1 {
+    font-size: 120px;
+    margin: 0;
+}
+
+.opener p {
+    font-size: 48px;
+    margin: 5px 0 0;
+}
+
+/* For the known thing about cateringz */
+.home-icon {
+    display: flex;
+    justify-content: space-between;
+    padding: 60px 180px;
+}
+
+.home-icon .icon {
+    text-align: center;
+}
+
+.home-icon img {
+    width: 100px;
+    height: 100px;
+}
+
+.home-icon p {
+    color: antiquewhite; /*Changes the text color as for the description of each icon*/
+    font-size: 18px;
+}
+
+/* Best and Promo Headers */
+.best-header, .promo-header, .or-text {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 42px;
+    color: antiquewhite;
+}
+
+.best-header, .promo-header {
+    margin-top: 50px; /*give's space from each slider and from the word "or"*/
+}
+
+.or-text {
+    background-color: #88AB8E;/*Give's color to the background so it's doesnt just appear as white*/
+}
+
+/* Slider Container for best and promo slider*/
+.best-container, .promo-container {
+    display: flex;
+    justify-content: center;/*Make the content on the middle*/
+    align-items: center;
+    height: auto;
+    position: flex;
+    margin: 20px 0;
+}
+
+.slider {
+    width: 100%;
+    max-width: 1440px;
+    height: 224px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 10px;
+    margin: auto;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    animation: slide 15s infinite; /*15s is for the time limit of the sliding and infinite for looping to the front if image is done*/
+}
+
+.slide {
+    width: 100%;
+    flex-shrink: 0;
+}
+
+.slide img {
+    width: 100%;
+    height: 224px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+@keyframes slide {
+    0% { transform: translateX(0); } /*Start At the 1st picture and goes on until 100% then goes back since the animation is infinity*/
+    33.33% { transform: translateX(-100%); }
+    66.66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+/* Make the Bg Image blur */
+.bgimage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    filter: blur(35px);
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Responsive Start at 768 px */
+@media (max-width: 768px) {
+    .navbar ul {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul li {
+        margin-left: 0;
+        margin-bottom: 10px;
+    }
+
+    .opener h1 {
+        font-size: 60px;
+    }
+
+    .opener p {
+        font-size: 24px;
+    }
+
+    .home-icon {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px;
+    }
+
+    .home-icon .icon {
+        margin-bottom: 20px;
+    }
+
+    .home-icon img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .home-icon p {
+        font-size: 16px;
+    }
+
+    .best-header, .promo-header, .or-text {
+        font-size: 32px;
+    }
+
+    .slider {
+        width: 100%;
+    }
+
+    .slides {
+        width: 300%;
+    }
+}
+
+/* Responsive for phones Start At 480px */
+@media (max-width: 480px) {
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .navbar ul li a {
+        font-size: 20px;
+    }
+
+    .opener h1 {
+        font-size: 40px;
+    }
+
+    .opener p {
+        font-size: 20px;
+    }
+
+    .home-icon img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .home-icon p {
+        font-size: 14px;
+    }
+
+    .best-header, .promo-header, .or-text {
+        font-size: 24px;
+    }
+
+    .slider {
+        height: 200px;
+    }
+
+    .slide img {
+        height: 200px;
+    }
+}

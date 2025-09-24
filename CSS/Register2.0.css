@@ -1,0 +1,218 @@
+body {
+    font-family: "Playfair Display", serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navbar css */
+.navbar {
+    display: flex; /*Use flex for easier time on space, aligning and responsive*/
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgba(51, 51, 51, 0.8); /* Semi-transparent background */
+    padding: 10px 20px;
+    backdrop-filter: blur(10px); /* Blur effect */
+}
+
+.navbar .logo {
+    color: white; /*Make The logo Color white*/
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.navbar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    border: 2px solid transparent; 
+    padding: 5px; 
+    transition: border 0.3s ease;
+    border-radius: 4px;
+}
+
+.navbar ul li a:hover {
+    border: 2px solid #000; /* Border color on hover */
+    border-radius: 4px;
+}
+
+/* Navbar css */
+/* form css */
+
+.content-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+}
+
+.registration-info {
+    width: 35%;/*Make The width of the box bg for regis*/
+}
+
+.registration-info .Reg {
+    color: rgba(30, 30, 30, 1); 
+    font-weight: bold; 
+    font-size: 74px; /* Adjust font size */
+    text-align: left; /* Align text to the left */
+    line-height: 1.2; /* Adjust line height for spacing */
+}
+
+.form-container {
+    width: 40%;
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent background */
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px); /* Blur effect */
+    position: relative;
+    z-index: 1;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+input, select {
+    font-size: 18px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(135, 123, 116, 0.35);
+    border-radius: 8px;
+    background-color: rgba(255, 255, 255, 0.6);
+}
+
+button {
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background-color: rgba(135, 123, 116, 0.35);
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(135, 123, 116, 0.5);
+}
+
+.content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.checkbox-container label {
+    font-size: 20px;
+    margin-left: 10px;
+}
+
+/*Responsive Start At 768px for tablet*/
+@media (max-width: 768px) {
+    .navbar .logo {
+        font-size: 20px;
+    }
+
+    .navbar ul li a {
+        font-size: 20px;
+    }
+
+    .content-container {
+        width: 95%;
+    }
+
+    .registration-info .Reg {
+        font-size: 28px;
+    }
+
+    .form-container {
+        padding: 15px;
+    }
+
+    label {
+        font-size: 18px;
+    }
+
+    input, select {
+        font-size: 14px;
+    }
+
+    button {
+        font-size: 14px;
+    }
+
+    .checkbox-container label {
+        font-size: 14px;
+    }
+}
+
+/* Responsive for phones Start At 480px */
+@media (max-width: 480px) {
+    .navbar .logo {
+        font-size: 18px;
+    }
+
+    .navbar ul li a {
+        font-size: 18px;
+    }
+
+    .content-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .registration-info .Reg {
+        font-size: 30px;
+    }
+
+    .form-container {
+        width: 100%;
+        padding: 10px;
+    }
+
+    label {
+        font-size: 16px;
+    }
+
+    input, select {
+        font-size: 12px;
+        padding: 8px;
+    }
+
+    button {
+        font-size: 12px;
+    }
+
+    .checkbox-container label {
+        font-size: 12px;
+    }
+}
